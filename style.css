@@ -1,0 +1,1282 @@
+/* ==========================================================
+   AI FITNESS HUB PRO
+   Professional Main Stylesheet
+   Author: Ayesha Zaib Warraich
+========================================================== */
+
+
+/* ================= ROOT ================= */
+
+:root{
+
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --secondary:#06b6d4;
+
+    --dark:#0f172a;
+    --dark-light:#1e293b;
+
+    --white:#ffffff;
+    --gray:#64748b;
+    --light:#f8fafc;
+
+    --success:#22c55e;
+
+    --shadow:0 15px 40px rgba(0,0,0,0.12);
+
+    --transition:0.3s ease;
+
+}
+
+
+/* ================= RESET ================= */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    color:var(--dark);
+
+    background:#ffffff;
+
+    line-height:1.6;
+
+}
+
+
+img{
+
+    width:100%;
+    display:block;
+
+}
+
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+ul{
+
+    list-style:none;
+
+}
+
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+
+/* ================= BUTTONS ================= */
+
+
+.btn-primary{
+
+    display:inline-block;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.btn-secondary{
+
+    display:inline-block;
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+    padding:10px 25px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+
+.btn-secondary:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+
+
+/* ================= HEADER ================= */
+
+
+.header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:white;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+
+}
+
+
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:20px 0;
+
+}
+
+
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+
+.nav-links a{
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+}
+
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+
+
+/* ================= HERO ================= */
+
+
+.hero{
+
+    padding:100px 0;
+
+    background:linear-gradient(135deg,#eff6ff,#ffffff);
+
+}
+
+
+
+.hero-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:50px;
+
+}
+
+
+
+.hero-tag{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+
+.hero h1{
+
+    font-size:55px;
+
+    line-height:1.2;
+
+    margin:20px 0;
+
+}
+
+
+.hero h1 span{
+
+    color:var(--primary);
+
+}
+
+
+.hero p{
+
+    color:var(--gray);
+
+    margin-bottom:30px;
+
+}
+
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+
+.hero-stats{
+
+    display:flex;
+
+    gap:35px;
+
+    margin-top:50px;
+
+}
+
+
+.hero-stats h3{
+
+    font-size:28px;
+
+    color:var(--primary);
+
+}
+
+
+.hero-image img{
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+/* ================= SECTION TITLE ================= */
+
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+
+.section-title span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+
+.section-title h2{
+
+    font-size:38px;
+
+    margin:10px 0;
+
+}
+
+
+.section-title p{
+
+    color:var(--gray);
+
+}
+
+
+
+/* ================= FEATURES ================= */
+
+
+.features,
+.plans,
+.progress-section,
+.testimonials,
+.contact,
+.bmi{
+
+    padding:90px 0;
+
+}
+
+
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+.feature-card{
+
+    padding:35px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    text-align:center;
+
+    transition:var(--transition);
+
+}
+
+
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.feature-card i{
+
+    font-size:40px;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* ================= PLANS ================= */
+
+
+.plan-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+.plan-card{
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+.plan-card i{
+
+    font-size:45px;
+
+    color:var(--primary);
+
+}
+
+
+.plan-card h3{
+
+    font-size:28px;
+
+    margin:20px 0;
+
+}
+
+
+.plan-card li{
+
+    margin:10px 0;
+
+    color:var(--gray);
+
+}
+
+
+
+.featured{
+
+    border:3px solid var(--primary);
+
+}
+
+
+
+/* ================= AI TRAINER ================= */
+
+
+.trainer{
+
+    padding:90px 0;
+
+    background:var(--light);
+
+}
+
+
+.trainer-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 300px;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+
+.ai-box{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.ai-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.ai-result{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    background:#eff6ff;
+
+    border-radius:10px;
+
+}
+
+
+
+.trainer-image{
+
+    font-size:150px;
+
+    color:var(--primary);
+
+    text-align:center;
+
+}
+
+
+
+/* ================= BMI ================= */
+
+
+.bmi-box{
+
+    max-width:500px;
+
+    margin:auto;
+
+    padding:40px;
+
+    box-shadow:var(--shadow);
+
+    border-radius:20px;
+
+}
+
+
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+
+.input-group input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:8px;
+
+}
+
+
+
+/* ================= NUTRITION ================= */
+
+
+.nutrition{
+
+    padding:90px 0;
+
+}
+
+
+
+.nutrition-container{
+
+    display:grid;
+
+    grid-template-columns:300px 1fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+
+.nutrition-image{
+
+    font-size:150px;
+
+    color:var(--success);
+
+    text-align:center;
+
+}
+
+
+.nutrition-cards div{
+
+    padding:20px;
+
+    margin:15px 0;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    border-radius:15px;
+
+}
+
+
+
+/* ================= PROGRESS ================= */
+
+
+.progress-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.progress-card{
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+.progress-card i{
+
+    font-size:40px;
+
+    color:var(--primary);
+
+}
+
+
+
+/* ================= TESTIMONIALS ================= */
+
+
+.testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+.testimonial-card{
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+/* ================= CONTACT ================= */
+
+
+.contact-box{
+
+    max-width:600px;
+
+    margin:auto;
+
+}
+
+
+.contact-box input,
+.contact-box textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+}
+
+
+.contact-box textarea{
+
+    height:150px;
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+
+.footer{
+
+    background:var(--dark);
+
+    color:white;
+
+    padding-top:60px;
+
+}
+
+
+
+.footer-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:40px;
+
+}
+
+
+.footer a{
+
+    display:block;
+
+    margin:10px 0;
+
+}
+
+
+.footer-social i{
+
+    font-size:25px;
+
+    margin-right:15px;
+
+}
+
+
+.footer-bottom{
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:40px;
+
+    background:#020617;
+
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+/* ================= MOBILE MENU ================= */
+
+
+.menu-btn{
+
+    display:none;
+
+    background:none;
+
+    border:none;
+
+    font-size:28px;
+
+    color:var(--primary);
+
+    cursor:pointer;
+
+}
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+
+@media(max-width:900px){
+
+
+.navbar{
+
+    position:relative;
+
+}
+
+
+.menu-btn{
+
+    display:block;
+
+}
+
+
+.nav-links{
+
+    position:absolute;
+
+    top:80px;
+
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    display:none;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:25px 0;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+
+
+.nav-links li{
+
+    margin:15px 0;
+
+}
+
+
+
+.navbar .btn-primary{
+
+    display:none;
+
+}
+
+
+
+.hero-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+
+.hero-buttons{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+
+.hero-stats{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.feature-grid,
+.plan-grid,
+.progress-grid,
+.testimonial-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.trainer-container,
+.nutrition-container,
+.footer-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+/* Mobile Menu */
+.menu-toggle {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: #111;
+    z-index: 1000;
+}
+
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .nav-links.active{
+        display:flex;
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        padding:20px;
+        z-index:999;
+    }
+
+}
+
+html{
+    scroll-behavior:smooth;
+}
+/* ================= MOBILE HERO FIX ================= */
+
+@media(max-width:768px){
+
+    .hero{
+        padding:80px 20px 40px;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:36px;
+        line-height:1.2;
+    }
+
+    .hero p{
+        font-size:16px;
+        margin-top:15px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        gap:15px;
+        align-items:center;
+    }
+
+    .hero-buttons a,
+    .hero-buttons button{
+        width:90%;
+    }
+
+    .hero-image img{
+        width:90%;
+        margin-top:30px;
+    }
+
+}
+
+/* ================= MOBILE FEATURES FIX ================= */
+
+@media(max-width:768px){
+
+    .features-container,
+    .features-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+
+    .feature-card{
+        width:100%;
+        padding:25px 20px;
+        text-align:center;
+    }
+
+
+    .feature-card h3{
+        font-size:22px;
+    }
+
+
+    .feature-card p{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+}
+
+/* ================= MOBILE WORKOUT PLANS FIX ================= */
+
+@media(max-width:768px){
+
+    .workout-container,
+    .workout-grid,
+    .plans-container{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+
+    .workout-card,
+    .plan-card{
+        width:100%;
+        padding:30px 20px;
+        text-align:center;
+    }
+
+
+    .workout-card h3,
+    .plan-card h3{
+        font-size:24px;
+    }
+
+
+    .workout-card p,
+    .plan-card p{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+
+    .workout-card button,
+    .plan-card button{
+        width:100%;
+    }
+
+}
+
+/* ================= MOBILE AI TRAINER & BMI FIX ================= */
+
+@media(max-width:768px){
+
+    .ai-box,
+    .bmi-box{
+        width:100%;
+        padding:25px 20px;
+        text-align:center;
+    }
+
+
+    .ai-box input,
+    .bmi-box input{
+        width:100%;
+        padding:14px;
+        margin-bottom:15px;
+    }
+
+
+    .ai-box button,
+    .bmi-box button{
+        width:100%;
+        padding:14px;
+    }
+
+
+    .bmi-container,
+    .ai-container{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+
+    .ai-box h2,
+    .bmi-box h2{
+        font-size:26px;
+    }
+
+
+    .ai-box p,
+    .bmi-box p{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+}
+
+/* ================= FINAL MOBILE POLISH ================= */
+
+@media(max-width:768px){
+
+    .footer{
+        text-align:center;
+        padding:30px 20px;
+    }
+
+
+    .footer p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+
+    .nav-links{
+        transition:0.3s ease;
+    }
+
+}
+
+/* =========================================================
+   NAVIGATION ACTIONS
+========================================================= */
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 18px;
+
+    margin-left: 30px;
+
+}
+
+.nav-login {
+
+    color: var(--text-light);
+
+    font-size: 0.95rem;
+
+    font-weight: 600;
+
+    padding: 10px 8px;
+
+    transition: var(--transition);
+
+}
+
+.nav-login:hover {
+
+    color: var(--white);
+
+}
+
+.nav-cta {
+
+    padding: 11px 22px;
+
+    min-width: 145px;
+
+    white-space: nowrap;
+
+}
+
+.nav-cta i {
+
+    font-size: 0.85rem;
+
+    transition: transform 0.3s ease;
+
+}
+
+.nav-cta:hover i {
+
+    transform: translateX(4px);
+
+}
+
+/* Prevent fixed navbar from covering anchor sections */
+
+section[id] {
+
+    scroll-margin-top: 100px;
+
+}
