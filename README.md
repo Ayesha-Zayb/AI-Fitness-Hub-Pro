@@ -350,7 +350,7 @@ The platform is intended for educational and demonstration purposes and should n
 
 ## Author
 
-**Ayesha Zaib Warraich**
+**Ayesha Zaib Warraich** & **ISHA IJAZ**
 
 AI Fitness Hub Pro was designed and developed as a fitness-focused web project combining modern front-end development with an AI-oriented user experience.
 
